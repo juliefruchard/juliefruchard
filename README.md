@@ -1,5 +1,5 @@
 
-# 👋 Hello, moi c'est Jade !
+# 👋 Hello, moi c'est Julie !
 
 ### 💻 Développeuse Front-End | UX/UI Designer
 
